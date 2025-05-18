@@ -1,5 +1,23 @@
 # Wiki de Gestión de Turnos Médicos
 
+## Índice
+- [1. SUJETOS](#1-sujetos)
+ - [Administradora](#administradora)
+ - [Profesional](#profesional)
+ - [Paciente](#paciente)
+- [2. OBJETOS](#2-objetos)
+ - [Agenda física](#agenda-física)
+ - [Historia clínica](#historia-clínica)
+ - [Seña](#seña)
+- [3. VERBOS](#3-verbos)
+ - [Filtrar consultas](#filtrar-consultas)
+ - [Asignar turno](#asignar-turno)
+ - [Gestionar demora](#gestionar-demora)
+- [4. ESTADOS](#4-estados)
+ - [Turno activo](#turno-activo)
+ - [Cancelado](#cancelado)
+ - [Urgencia](#urgencia)
+
 ## 1. SUJETOS
 
 ### <a id="administradora"></a>Término: Administradora
