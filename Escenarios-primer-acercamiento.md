@@ -48,7 +48,7 @@
    - *Restricción:* Máximo **3 reprogramaciones** por paciente antes de devolver seña.  
 
 **Excepciones:**  
-- *Paciente no responde:* Se deja turno como "cancelado" y se aplica política de no-show.  
+- *Paciente no responde:* Se deja turno como "cancelado" y se aplica política de no se presentó.  
 
 ---
 
