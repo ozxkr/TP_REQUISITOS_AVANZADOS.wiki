@@ -1,4 +1,4 @@
-### **ESCENARIO 1: ASIGNAR TURNO A [PACIENTE](https://github.com/ozxkr/TP_REQUISITOS_AVANZADOS/wiki/LEL-V2#termino-paciente)**  
+### **ESCENARIO 1: ASIGNAR TURNO A [PACIENTE](https://github.com/ozxkr/TP_REQUISITOS_AVANZADOS/wiki/LEL-V2#término-paciente)**  
 **Objetivo:** Gestionar la reserva de turnos de manera eficiente.  
 **Contexto:**  
 - **Ubicación Geográfica:** Consultorio (físico/digital).  
