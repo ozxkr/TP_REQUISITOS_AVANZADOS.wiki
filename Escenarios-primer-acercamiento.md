@@ -4,7 +4,7 @@
 - **Ubicación Geográfica:** Consultorio (físico/digital).  
 - **Ubicación Temporal:**  
   - *Precondición:*  
-    - El [Término: Paciente](https://github.com/ozxkr/TP_REQUISITOS_AVANZADOS/wiki/LEL-V2#término-paciente) contactó al consultorio (WhatsApp/redes/presencial).  
+    - El [Paciente](https://github.com/ozxkr/TP_REQUISITOS_AVANZADOS/wiki/LEL-V2#término-paciente) contactó al consultorio (WhatsApp/redes/presencial).  
     - La [Término: Administradora](https://github.com/ozxkr/TP_REQUISITOS_AVANZADOS/wiki/LEL-V2#término-administradora) verificó la especialidad requerida.  
 
 **Recursos:**  
